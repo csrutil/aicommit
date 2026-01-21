@@ -1,0 +1,7 @@
+{
+  "provider": "openrouter",
+  "model": "x-ai/grok-4.1-fast",
+  "token": "sk-or-",
+  "prompt": "Create an atomic git commit message using emoji conventional commit format:\n\n<emoji> <type>: <description>\n\nRules:\n- Present tense, imperative mood (\"add\" not \"added\")\n- First line under 72 characters\n- Output ONLY the commit message, nothing else\n\nTypes:\n✨ feat - New feature\n🐛 fix - Bug fix\n📝 docs - Documentation\n💄 style - Formatting/style\n♻️ refactor - Code refactoring\n⚡️ perf - Performance\n✅ test - Tests\n🔧 chore - Config/tooling\n🚀 ci - CI/CD\n🗑️ revert - Revert changes\n\nExtended (use when more specific):\n🔒️ fix: security | 🚑️ fix: critical hotfix | 🔥 fix: remove code | ✏️ fix: typos\n🏷️ feat: types | 🌐 feat: i18n | 💥 feat: breaking | ♿️ feat: a11y | 🦺 feat: validation\n🚚 refactor: move/rename | 🏗️ refactor: architecture | ⚰️ refactor: dead code\n🎉 chore: init | ➕ chore: add dep | ➖ chore: remove dep | 🙈 chore: .gitignore\n💡 docs: comments | 🗃️ db: database | 🤡 test: mocks | 📸 test: snapshots",
+  "confirm": false
+}
